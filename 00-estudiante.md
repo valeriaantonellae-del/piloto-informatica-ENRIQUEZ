@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre**ENRIQUEZ VALERIA ANTONELLA
+- **Tecnicatura:**MARKETING DIGITAL 
+- **Cohorte / turno:**NOCHE
+- **Fecha:**11/12/2026
