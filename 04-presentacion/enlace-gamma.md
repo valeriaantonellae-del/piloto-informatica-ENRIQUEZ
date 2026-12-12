@@ -1,7 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
-
+- **Enlace público de Gamma:** https://gamma.app/docs/Plan-de-Lanzamiento-Digital-de-Chipa-Congelada-3-Meses-m6ot0vkvkpu77ca
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
 2. Contexto del caso y pregunta del módulo
